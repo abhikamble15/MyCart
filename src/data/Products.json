@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15",
+    "category": "Mobile",
+    "brand": "Apple",
+    "price": 79999,
+    "stock": 10,
+    "rating": 4.8,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569",
+    "description": "Latest Apple smartphone with A16 Bionic chip and advanced camera system."
+  },
+  {
+    "id": 2,
+    "name": "Galaxy S24",
+    "category": "Mobile",
+    "brand": "Samsung",
+    "price": 74999,
+    "stock": 8,
+    "rating": 4.7,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf"
+  },
+  {
+    "id": 5,
+    "name": "Dell Inspiron 15",
+    "category": "Laptop",
+    "brand": "Dell",
+    "price": 65999,
+    "stock": 7,
+    "rating": 4.4,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+  },
+  {
+    "id": 6,
+    "name": "Sony WH-1000XM5",
+    "category": "Headphones",
+    "brand": "Sony",
+    "price": 29999,
+    "stock": 15,
+    "rating": 4.8,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
+    "description": "Powerful and lightweight laptop with Apple M3 processor."
+  },
+  {
+    "id": 7,
+    "name": "Logitech MX Master 3S",
+    "category": "Mouse",
+    "brand": "Logitech",
+    "price": 8999,
+    "stock": 20,
+    "rating": 4.7,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db"
+  },
+  {
+    "id": 8,
+    "name": "Samsung 55 Inch Smart TV",
+    "category": "Television",
+    "brand": "Samsung",
+    "price": 55999,
+    "stock": 6,
+    "rating": 4.5,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1593784991095-a205069470b6"
+  },
+  {
+    "id": 9,
+    "name": "Apple Watch Series 9",
+    "category": "Smart Watch",
+    "brand": "Apple",
+    "price": 42999,
+    "stock": 9,
+    "rating": 4.8,
+    "isAvailable": true,
+    "image": "https://images.unsplash.com/photo-1510017803434-a899398421b3"
+  }
+]
